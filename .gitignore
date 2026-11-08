@@ -1,0 +1,11 @@
+# --- The product itself: never upload these ---
+*.pdf
+blueprint.html
+build_blueprint.py
+
+# --- Local tooling ---
+.claude/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
